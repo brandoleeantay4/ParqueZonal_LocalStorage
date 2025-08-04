@@ -29,6 +29,8 @@ const User = sequelize.define('User', {
     allowNull: false,
     defaultValue: 'admin', // Por defecto, los usuarios creados serán administradores
   },
+}, {
+  tableName: 'users'
 });
 
 module.exports = User;

@@ -27,6 +27,8 @@ const Animal = sequelize.define('Animal', {
     type: DataTypes.BOOLEAN,
     defaultValue: true,
   },
+}, {
+  tableName: 'animals'
 });
 
 module.exports = Animal;

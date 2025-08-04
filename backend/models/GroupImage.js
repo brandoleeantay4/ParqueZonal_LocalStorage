@@ -19,6 +19,8 @@ const GroupImage = sequelize.define('GroupImage', {
     type: DataTypes.BOOLEAN,
     defaultValue: true,
   },
+}, {
+  tableName: 'groupimages'
 });
 
 module.exports = GroupImage;

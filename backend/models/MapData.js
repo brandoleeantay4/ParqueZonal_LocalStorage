@@ -15,6 +15,8 @@ const MapData = sequelize.define('MapData', {
     type: DataTypes.BOOLEAN,
     defaultValue: true,
   },
+}, {
+  tableName: 'mapdata'
 });
 
 module.exports = MapData;

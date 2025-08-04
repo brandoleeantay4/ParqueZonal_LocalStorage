@@ -27,6 +27,8 @@ const HeroSlide = sequelize.define('HeroSlide', {
     type: DataTypes.BOOLEAN,
     defaultValue: true,
   },
+}, {
+  tableName: 'heroslides'
 });
 
 module.exports = HeroSlide;

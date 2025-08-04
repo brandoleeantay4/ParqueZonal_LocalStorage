@@ -27,6 +27,8 @@ const Wonder = sequelize.define('Wonder', {
     type: DataTypes.BOOLEAN,
     defaultValue: true,
   },
+}, {
+  tableName: 'wonders'
 });
 
 module.exports = Wonder;

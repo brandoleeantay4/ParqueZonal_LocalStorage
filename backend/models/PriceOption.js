@@ -31,6 +31,8 @@ const PriceOption = sequelize.define('PriceOption', {
     type: DataTypes.BOOLEAN,
     defaultValue: true,
   },
+}, {
+  tableName: 'priceoptions'
 });
 
 module.exports = PriceOption;
